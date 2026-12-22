@@ -1,0 +1,8 @@
+{ "telas": [
+  { "nome": "inicio", "rota": "/" },
+  { "nome": "kit", "rota": "/produto/42?aba=composicao" },
+  { "nome": "sincronizacao", "rota": "/sincronizacao" },
+  { "nome": "pendencias", "rota": "/pendencias" },
+  { "nome": "planilha", "rota": "/planilha?exemplo=1" },
+  { "nome": "ajustes", "rota": "/ajustes" }
+] }
